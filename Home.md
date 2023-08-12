@@ -24,6 +24,15 @@ graph TD;
     E -->|Process Transactions| B;
 ```
 
+## User and Role
+
+| Role | Permissions |
+|-|-|
+| **Learners** | - Can browse available courses and content <br>- Can purchase course access via tokens <br>- Access purchased content and learning materials <br>- Participate in course activities like assignments, quizzes, discussions <br>- Provide ratings and reviews for courses <br>- Earn rewards and badges for achievements |
+| **Educators** | - Can create and publish new courses <br>- Manage and edit their existing courses <br>- Set price and access conditions for their courses <br> - Review analytics on course performance <br>- Receive token payments and royalties from course purchases | 
+| **Admins** | - Manage user accounts and profiles <br>- Oversee course moderation and quality control <br>- Set platform fees and revenue distribution <br>- Manage disputes and policy issues <br>- Ban users or content if needed |
+| **Optional Roles** | - Teaching assistants - help manage course activities <br>- Affiliates/partners - promote content, get commissions <br>- Auditors - verify learner completions/credentials |
+
 ## 主な機能
 
 - 機能A
