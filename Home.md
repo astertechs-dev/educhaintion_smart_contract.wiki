@@ -4,6 +4,15 @@
 
 Smart contract for Astar Network chain educational platform using Rust (wasm) 
 
+* The core components would be learner accounts, educator/content creator accounts, educational content NFTs, and a token contract to facilitate payments and rewards.
+* Learners and educators would have wallet accounts on Astar to hold tokens and NFTs. The token contract would implement functions for purchasing and transferring tokens.
+* Educational content would be tokenized into NFTs. The NFT contract would implement access control so only purchasers can access the content. Royalties can be programmed to reward creators.
+* Astar smart contracts for business logic like enrollments, content licensing, rewards, etc. Rust is a good choice for writing secure and efficient contracts.
+* Off-chain services could supplement the blockchain, like user profiles, content hosting, analytics. But key interactions would happen on-chain.
+* Transactions would be settled rapidly and cheaply on Astar's WASM-optimized PoS blockchain.
+* For transparency, important events and parameters configured in the smart contracts could be logged on-chain. The event history would be verifiable.
+* Upgradability is important for long-term sustainability. Use open standards like ERC721, proxy contracts and diamond patterns.
+
 ## Business Concept diagram
 ```mermaid
 graph LR
