@@ -116,6 +116,64 @@ end
   </tr>
 </table>
 
+## User attributes & Account management flow
+Here are some ideas for specifying user profile attributes and account flows for an education platform
+
+### User Profile Attributes
+* Name
+* Email address (used as username)
+* Password
+* Profile photo
+* Biography
+* Social media links
+* Payment details
+* Education history
+* Credentials/certificates
+* Skills/interests
+* Settings (notifications, privacy)
+
+### Account Creation
+* Email, password, name
+* Confirm email
+* Optionally connect social media
+* Accept Terms of Service
+
+### Account Management
+* Edit profile attributes
+* Change password
+* Manage payment methods
+* View purchase history
+* Download certificates/credentials
+* Enable 2FA for security
+
+### Educator Accounts
+* Include instructor bio
+* Bank details for payouts
+* Upload credentials/qualifications
+* Specify subjects taught
+
+### Identity Verification
+* Email verification required
+* KYC for instructors receiving payments
+* Audit learner credentials on request
+
+
+## KYC/AML
+Here are some common KYC/AML (Know Your Customer/Anti-Money Laundering) requirements for setting up accounts on an education platform:
+
+* **Identity verification** - Require government ID upload (driver's license, passport, etc) to confirm user identity.
+* **Address verification** - User provides documentation for proof of address (utility bill, bank statement, etc).
+* **Photo/video verification** - User uploads a selfie photo or records a live video for facial recognition match.
+* **PEP screening** - Screen users against watchlists to identify politically exposed persons or sanctioned individuals.
+* **Background checks** - For educators/instructors, run background checks for any red flags.
+* **Transaction monitoring** - Analyze transactions to identify any suspicious patterns indicative of money laundering.
+* **Limited accounts** - Allow limited access without KYC, but require ID for high-risk activities like withdrawals.
+* **Audit logs** - Maintain detailed logs of verification checks and investigatory trails.
+* **Automated workflows** - Use AI/ML to automate identity verification steps for efficiency.
+* **External integrations** - Integrate with specialized KYC providers like Jumio, Onfido for automated checks.
+
+The level of KYC/AML required depends on the platform's risk assessment. A balanced approach reduces friction for users while still maintaining compliance.
+
 ## 主な機能
 
 - 機能A
